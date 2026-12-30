@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#4e1b44"/>
+      <stop offset="55%" stop-color="#1e0d34"/>
+      <stop offset="100%" stop-color="#0d051a"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff8fb4" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#e4c485" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e4c485" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8eb2"/>
+      <stop offset="52%" stop-color="#d63366"/>
+      <stop offset="100%" stop-color="#7c1238"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4d1"/>
+      <stop offset="50%" stop-color="#e4c485"/>
+      <stop offset="100%" stop-color="#b88635"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="210" fill="url(#halo)"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="url(#gold)" stroke-width="4" stroke-opacity="0.55"/>
+  <circle cx="256" cy="256" r="184" fill="none" stroke="#ffd8e6" stroke-width="1.5" stroke-opacity="0.22"/>
+  <g fill="#ffe9b0" opacity="0.88">
+    <path d="M128 118l4.5 11.5L144 134l-11.5 4.5L128 150l-4.5-11.5L112 134l11.5-4.5z"/>
+    <path d="M388 142l3.5 9L400.5 154.5l-9 3.5-3.5 9-3.5-9-9-3.5 9-3.5z"/>
+    <circle cx="110" cy="340" r="3.5"/>
+    <circle cx="404" cy="322" r="4"/>
+    <circle cx="256" cy="84" r="3"/>
+  </g>
+  <g transform="translate(256 264) scale(10.8) translate(-12 -12)">
+    <path d="M12 21s-8.5-5.3-10-10.6C1 6.6 3.6 3.5 7 3.5c2.1 0 3.9 1.2 5 3 1.1-1.8 2.9-3 5-3 3.4 0 6 3.1 5 6.9C20.5 15.7 12 21 12 21Z"
+          fill="url(#heart)" stroke="url(#gold)" stroke-width="0.65"/>
+  </g>
+  <text x="256" y="408" text-anchor="middle" fill="#ffe9b0" font-family="Georgia, serif" font-style="italic" font-size="38" letter-spacing="2">Y &amp; A</text>
+</svg>
